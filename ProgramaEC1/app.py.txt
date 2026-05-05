@@ -1,0 +1,28 @@
+valor_frete = 15.0
+
+
+nome_cliente = input("Nome do cliente: ")
+valor_produto = float(input("Valor do produto: R$ "))
+quantidade = int(input("Quantidade: "))
+horario = input("horário da compra:")
+
+total_bruto = valor_produto * quantidade
+
+if total_bruto > 100.0:
+    desconto = 15.0
+    print("Você ganhou R$ 15,00 de desconto!")
+elif total_bruto >= 70.0:
+    desconto = 5.0
+    print("Você ganhou R$ 5,00 de desconto!")
+else:
+    desconto = 0.0
+    
+total_final = (total_bruto - desconto) + valor_frete
+
+print("---RECIBO---")
+print("loja: BRA atendimentos")
+print("Cliente:", nome_cliente)
+print("Total com frete: R$ ", total_final)
+print("Horário da compra:", horario)
+print("Volte sempre!")
+
